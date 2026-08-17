@@ -1,3 +1,5 @@
+
+
 # Neumorph.scss
 
 ----
@@ -25,8 +27,8 @@ Check **Dark and Light** themes and choose what you need, Neumorph.scss with boo
 ### Dark themed
 * neumorph-dark.css
 * neumorph-dark.min.css
-* neumorph-dark-full.css
-* neumorph-dark-full.min.css
+* neumorph-full-dark.css
+* neumorph-full-dark.min.css
 
 
 ## Custom styles
